@@ -1,0 +1,14 @@
+*.pem
+*.key
+*secret*
+*password*
+.env
+*.tfstate
+*.tfstate.backup
+.terraform/
+kubeconfig
+__pycache__/
+*.vdi
+*.ova
+.DS_Store
+Thumbs.db
